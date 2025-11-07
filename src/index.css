@@ -1,0 +1,76 @@
+* {
+  font-family: 'Montserrat', sans-serif;
+}
+h1, h2, h3, .hero-title {
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  text-transform: uppercase;
+}
+
+p, span, button {
+  font-weight: 500;
+  letter-spacing: 0.2px;
+}
+
+/* СБРОС СТИЛЕЙ И БАЗОВЫЕ НАСТРОЙКИ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* БАЗОВЫЕ СТИЛИ BODY */
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* СВЕТЛАЯ ТЕМА */
+body.svetlaya {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* ТЕМНАЯ ТЕМА */
+body.temnaya {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* ОБЩИЕ СТИЛИ ДЛЯ КНОПОК */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* ОБЩИЕ СТИЛИ ДЛЯ ССЫЛОК */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* УТИЛИТЫ */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* СКРЫТЫЙ ЭЛЕМЕНТ ДЛЯ СКРИНРИДЕРОВ */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
